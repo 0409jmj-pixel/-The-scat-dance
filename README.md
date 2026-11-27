@@ -31,4 +31,8 @@ tools/make_og.py    OG 이미지·아이콘 생성 스크립트 (수정 후 재�
 
 ## 배포
 
-GitHub Pages(main 브랜치 루트)로 서비스합니다. 정적 파일만 사용하므로 별도 빌드가 필요 없습니다.
+- 저장소: https://github.com/0409jmj-pixel/-The-scat-dance
+- 라이브 사이트: https://0409jmj-pixel.github.io/-The-scat-dance/
+- GitHub Pages가 켜져 있고, 배포 소스는 **`gh-pages` 브랜치 루트**입니다(레거시 빌드, 별도 빌드 과정 없음).
+- `main`과 `gh-pages`는 같은 내용을 유지합니다. 수정할 때는 `main`에 커밋한 뒤 `git push origin main:gh-pages`로 함께 올리면 사이트가 갱신됩니다.
+- Settings → Pages에서 소스를 `main`으로 바꿔도 그대로 동작합니다(두 브랜치 내용이 같음).
