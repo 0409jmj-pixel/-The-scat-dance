@@ -311,6 +311,17 @@ section[id]{ scroll-margin-top:84px; }
   color:transparent;
   -webkit-text-fill-color:transparent;
 }
+.hero-title .hero-title-ko{
+  font-family:var(--ff-body);
+  font-weight:700;
+  font-size:clamp(14px,1.6vw,18px);
+  line-height:1.5;
+  letter-spacing:-.01em;
+  text-transform:none;
+  color:var(--amber);
+  margin-top:clamp(18px,2.2vw,26px);
+  padding-left:0;
+}
 .hero-sub{
   max-width:600px;
   font-size:clamp(15.5px,1.7vw,18.5px);

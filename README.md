@@ -16,12 +16,15 @@ index.html          랜딩페이지 (전체 콘텐츠 + SEO 메타 + JSON-LD)
 styles.css          스타일 (반응형, 다크/라이트 섹션)
 main.js             모바일 메뉴 · 스크롤 등장 · FAQ 아코디언
 404.html            없는 주소 안내
-robots.txt          크롤링 허용 + 사이트맵 위치
+robots.txt          크롤러 허용 (검색엔진 + AI 크롤러) + 사이트맵 위치
 sitemap.xml         사이트맵
+llms.txt            AI 비서·에이전트(GEO)용 사이트 요약 (마크다운)
 site.webmanifest    홈 화면 추가용 매니페스트
 assets/             파비콘 · OG 이미지 · 앱 아이콘
 tools/make_og.py    OG 이미지·아이콘 생성 스크립트 (수정 후 재실행)
 ```
+
+빌드 단계가 없는 순수 정적 사이트라서 저장소 루트가 곷 배포 루트입니다. `llms.txt`·`robots.txt`·`sitemap.xml`은 루트에 그대로 두면 됩니다.
 
 ## 수정 방법
 

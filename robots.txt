@@ -1,5 +1,74 @@
+# 더스캣댄스 (THE SCAT DANCE) — 곤지암 댄스 피트니스 스튜디오
+# 검색엔진과 AI 크롤러가 사이트 전체와 llms.txt, sitemap.xml을 읽을 수 있도록 허용합니다.
+
 User-agent: *
+Allow: /
+
+# ---- 네이버 ----
+User-agent: Yeti
+Allow: /
+
+User-agent: NaverBot
+Allow: /
+
+# ---- 구글 ----
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# ---- OpenAI ----
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# ---- Anthropic ----
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# ---- Perplexity ----
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# ---- 기타 검색·AI ----
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Daum
 Allow: /
 
 # 검색엔진에 알려줄 사이트맵
 Sitemap: https://0409jmj-pixel.github.io/-The-scat-dance/sitemap.xml
+
+# AI 비서·에이전트용 사이트 요약
+# LLMs.txt: https://0409jmj-pixel.github.io/-The-scat-dance/llms.txt
