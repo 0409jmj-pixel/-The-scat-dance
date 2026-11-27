@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>페이지를 찾을 수 없습니다 | 더스캣댄스</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{ --ink:#0b0710; --pink:#ff2f6d; --amber:#ffd23f; }
+  *{ box-sizing:border-box; }
+  body{
+    margin:0; min-height:100vh;
+    display:grid; place-items:center; text-align:center;
+    background:radial-gradient(900px 500px at 70% 0%, rgba(255,47,109,.22), transparent 62%), var(--ink);
+    color:#f6f0f8;
+    font-family:"Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;
+    padding:32px 22px;
+  }
+  .num{
+    font-family:"Anton",Impact,sans-serif;
+    font-size:clamp(76px,22vw,150px);
+    line-height:.9;
+    background:linear-gradient(96deg,var(--amber),var(--pink));
+    -webkit-background-clip:text; background-clip:text;
+    color:transparent; -webkit-text-fill-color:transparent;
+    margin:0 0 10px;
+  }
+  h1{ font-size:clamp(19px,3vw,24px); letter-spacing:-.03em; margin:0 0 12px; }
+  p{ color:#b3a6c0; font-size:15px; line-height:1.8; margin:0 0 28px; }
+  .btns{ display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
+  a{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:14px 24px; border-radius:100px;
+    font-weight:700; font-size:15px; text-decoration:none;
+    transition:transform .2s, background .2s;
+  }
+  a:hover{ transform:translateY(-2px); }
+  .home{ background:var(--pink); color:#fff; }
+  .tel{ border:1.5px solid rgba(255,255,255,.3); color:#fff; }
+</style>
+</head>
+<body>
+  <main>
+    <p class="num">404</p>
+    <h1>페이지를 찾을 수 없습니다</h1>
+    <p>주소가 바뀌었거나 삭제된 페이지예요.<br>더스캣댄스 홈으로 돌아가시면 됩니다.</p>
+    <div class="btns">
+      <a class="home" href="./">홈으로 가기</a>
+      <a class="tel" href="tel:+821096353223">010-9635-3223</a>
+    </div>
+  </main>
+</body>
+</html>

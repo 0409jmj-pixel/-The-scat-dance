@@ -1,0 +1,19 @@
+{
+  "name": "더스캣댄스 THE SCAT DANCE",
+  "short_name": "더스캣댄스",
+  "description": "경기 광주시 곤지암 댄스 피트니스 스튜디오. 줌바·필록싱·바디스킬릴리즈·바레·파운드핏·타바타.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#0b0710",
+  "theme_color": "#0b0710",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

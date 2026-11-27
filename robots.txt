@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 검색엔진에 알려줄 사이트맵
+Sitemap: https://0409jmj-pixel.github.io/the-scat-dance/sitemap.xml
