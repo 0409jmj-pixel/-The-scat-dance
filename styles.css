@@ -190,6 +190,7 @@ strong{ font-weight:700; }
 
 /* ---------- Section basics ---------- */
 .section{ padding:clamp(64px,9vw,112px) 0; position:relative; }
+section[id]{ scroll-margin-top:84px; }
 .kicker{
   font-family:var(--ff-display);
   font-size:12.5px; letter-spacing:.22em;
@@ -1017,6 +1018,16 @@ strong{ font-weight:700; }
     color:#fff;
     border:1px solid rgba(255,255,255,.18);
   }
+}
+
+@media (max-width:560px){
+  .hero-facts{ gap:8px 22px; }
+  .hero-facts li,
+  .hero-facts li + li{
+    padding:0; border:0;
+    flex-direction:row; align-items:baseline; gap:7px;
+  }
+  .hero-facts span{ font-size:12px; }
 }
 
 @media (max-width:480px){
